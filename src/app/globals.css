@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-medical-white: #FFFFFF;
+  --color-clinical-teal: #E8F3F1;
+  --color-soft-sage: #E8F3F1;
+  --color-deep-slate: #2D3748;
+  
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), ui-serif, Georgia, serif;
+}
+
+:root {
+  --background: var(--color-medical-white);
+  --foreground: var(--color-deep-slate);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html {
+  scroll-behavior: smooth;
+}
